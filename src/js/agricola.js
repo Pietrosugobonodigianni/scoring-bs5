@@ -49,3 +49,16 @@ function scorecow(count) {
         return 4;
     }
 }
+
+export function scoreanimal(animal, count) {
+    switch (animal) {
+        case 'sheep':
+            return scoresheep(count);
+        case 'pig':
+            return scorepig(count);
+        case 'cow':
+            return scorecow(count);
+        default:
+            return 0;
+    }
+}
