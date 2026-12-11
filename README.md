@@ -1,16 +1,4 @@
-# Bootstrap w/ Vite
+# contador de pontos do agricola
 
-Include [Bootstrap](https://getbootstrap.com)'s source Sass and individual JavaScript plugins with [Vite](https://vitejs.dev/).
-
-## Edit in browser
-
-[![Open in StackBlitz](https://developer.stackblitz.com/img/open_in_stackblitz.svg)](https://stackblitz.com/github/twbs/examples/tree/main/vite?file=src%2Findex.html)
-
-## How to use
-
-```sh
-git clone https://github.com/twbs/examples.git
-cd examples/vite/
-npm install
-npm start
-```
+Agricola é um jogo de tabuleiro de estratégia no qual cada jogador gerencia fazendeiros do século XVII, precisando arar campos, semear, criar animais, construir cercas e expandir sua casa para alimentar seus membros.
+Um contador de pontos é extremamente útil no final da partida porque a pontuação envolve mais de 15 categorias distintas, fiz um simples contador para os animais.
