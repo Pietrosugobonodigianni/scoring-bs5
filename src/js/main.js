@@ -16,8 +16,11 @@ const onchange = (event) => {
     scores[player] += score
   })
 
-  
-  console.log(scores)
+  Object.entries(scores).forEach(([player, score]) => {
+    const scoreElement = document.querySelector(`.score-${player}`)
+    scoreElement.textContent = score
+  })
+
 }
 
 form.addEventListener('change', onchange)
